@@ -3,13 +3,20 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-home",
+    title: "home",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
+  },{id: "nav-about",
+          title: "about",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/about/";
+          },
+        },{id: "nav-blog",
           title: "blog",
           description: "",
           section: "Navigation",
@@ -51,7 +58,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-international-day-of-women-and-girls-in-science",
+        },{id: "post-becoming-senior-without-losing-your-younger-self",
+        
+          title: "Becoming senior without losing your younger self",
+        
+        description: "On growing into seniority while staying true to the principles that brought you here",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/becoming-senior/";
+          
+        },
+      },{id: "post-international-day-of-women-and-girls-in-science",
         
           title: "International Day of Women and Girls in Science",
         
