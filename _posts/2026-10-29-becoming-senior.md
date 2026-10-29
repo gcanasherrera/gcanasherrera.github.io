@@ -73,7 +73,7 @@ Thankfully, I am not there yet.
 
 So how do I handle it? Again, imperfectly.
 
-I mostly keep one single principle: I want to remind _kind_. I surround myself with people who will tell me when I am wrong, and I try to make it safe for them to do so. I surrender myself of people I deeply admire due to their kindness, too. 
+I mostly keep one single principle: I want to remain _kind_. I surround myself with people who will tell me when I am wrong, and I try to make it safe for them to do so. I surrender myself of people I deeply admire due to their kindness, too. 
 
 I spend part of my just-earned but yet-little influence on things that will never appear on my CV: reviewing a student's code properly, pushing for someone else's name on a talk, building tools that make other people's work easier, helping one of the early-careers in the team icing their next job application. And I remind myself that seniority is not a reward for having been right in the past. I prefer to see it as a responsibility towards the people who come next.
 
