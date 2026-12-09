@@ -85,6 +85,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_veni/";
+            },},{id: "news-i-39-ve-been-awarded-a-netherlands-escience-center-fellowship",
+          title: 'I&amp;#39;ve been awarded a Netherlands eScience Center Fellowship',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_escience_fellowship/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
