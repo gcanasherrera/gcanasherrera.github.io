@@ -10,23 +10,15 @@ profile:
   align: right
   image: profile-1.png
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Leiden Observatory, 3.35</p>
-    <p>Gorlaeus Building, Einsteinweg 55</p>
-    <p>Leiden, the Netherlands</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
 Welcome! I’m Dr. Guadalupe Cañas-Herrera (Cañas from my father and Herrera from my mother), a Spanish scientist currently based in the Netherlands. My research sits at the interface between theory and observations, with a strong focus on combining diverse astronomical probes and advanced data-analysis techniques to extract robust cosmological information.
