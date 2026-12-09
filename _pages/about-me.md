@@ -6,11 +6,6 @@ nav: true
 nav_order: 0.5
 subtitle:
 
-profile:
-  align: right
-  image: profile-1.png
-  image_circular: false # crops the image to make it circular
-
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
@@ -20,8 +15,6 @@ announcements:
 latest_posts:
   enabled: false
 ---
-
-Welcome! I’m Dr. Guadalupe Cañas-Herrera (Cañas from my father and Herrera from my mother), a Spanish scientist currently based in the Netherlands. My research sits at the interface between theory and observations, with a strong focus on combining diverse astronomical probes and advanced data-analysis techniques to extract robust cosmological information.
 
 I grew up in Cantabria, was born in Madrid, and my family roots lie in La Mancha. Alongside my scientific career, I hold a Conservatoire degree in Music and Piano, and I am also an active, certified freelance fitness instructor—two pursuits that continue to shape how I think about discipline, creativity, and balance.
 
