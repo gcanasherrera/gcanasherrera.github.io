@@ -7,11 +7,11 @@ tags: career leadership
 categories: personal
 ---
 
-Nobody tells you when you become *senior*.
+Nobody tells you when you become _senior_.
 
 Because what does it mean to be senior, after all? There is no ceremony, no email, no moment when someone hands you the keys to _seniority_. One day, you simply notice that the room goes quiet when you speak, that people wait for your opinion before offering theirs, and that a rather casual comment of yours has somehow turned into someone's week of work.
 
-Suddenly, students seem a little less comfortable around you. You realise that you are spending more time procrastinating with profs, who invite you to join them, than with PhD candidates, who no longer think of asking you along. You disappear from the *youth coffee break* plans. And, at the same time, other faculty members start seeking your opinion, looking for you at lunchtime, making space for you at their tables.
+Suddenly, students seem a little less comfortable around you. You realise that you are spending more time procrastinating with profs, who invite you to join them, than with PhD candidates, who no longer think of asking you along. You disappear from the _youth coffee break_ plans. And, at the same time, other faculty members start seeking your opinion, looking for you at lunchtime, making space for you at their tables.
 
 Without quite noticing, you find yourself on the other side of a divide you never consciously chose to cross, or never even fully acknowledged existed. And every new invitation seems to widen the gap a little further.
 
@@ -73,7 +73,7 @@ Thankfully, I am not there yet.
 
 So how do I handle it? Again, imperfectly.
 
-I mostly keep one single principle: I want to remain _kind_. I surround myself with people who will tell me when I am wrong, and I try to make it safe for them to do so. I surrender myself of people I deeply admire due to their kindness, too. 
+I mostly keep one single principle: I want to remain _kind_. I surround myself with people who will tell me when I am wrong, and I try to make it safe for them to do so. I surrender myself of people I deeply admire due to their kindness, too.
 
 I spend part of my just-earned but yet-little influence on things that will never appear on my CV: reviewing a student's code properly, pushing for someone else's name on a talk, building tools that make other people's work easier, helping one of the early-careers in the team icing their next job application. And I remind myself that seniority is not a reward for having been right in the past. I prefer to see it as a responsibility towards the people who come next.
 
